@@ -1,0 +1,72 @@
+﻿<Window x:Class="PR7_171126.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PR7_171126"
+        mc:Ignorable="d"
+        Title="Пират" Height="550" Width="800" Background="#FCF4E7">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="2*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Image Source="Picrures/пират.jpg" Width="200"/>
+            <TextBlock Text="Ваше имя:" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding Pirat.Name}"/>  
+            <TextBlock Text="Ваш корабль:" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding Pirat.Ship}"/>
+        </StackPanel>
+        <StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Button Style="{StaticResource Pic_Button}" Command="{Binding Treasure_hunt}">
+                    <Button.Background>
+                        <ImageBrush ImageSource="Picrures\найти сокровища.jpg" />
+                    </Button.Background>
+                    <Button.Content>
+                        <TextBlock Text="Найти сокровища" Background="#FCF4E7"/>
+                    </Button.Content>
+                </Button>
+                <Button Style="{StaticResource Pic_Button}" Command="{Binding Swimming}">
+                    <Button.Background>
+                        <ImageBrush ImageSource="Picrures\поплавать.jpg"/>
+                    </Button.Background>
+                    <Button.Content>
+                        <TextBlock Text="Поплавать" Background="#FCF4E7"/>
+                    </Button.Content>
+                </Button>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Button Style="{StaticResource Pic_Button}" Command="{Binding Going_sea}">
+                    <Button.Background>
+                        <ImageBrush ImageSource="Picrures\выход в море.jpg"/>
+                    </Button.Background>
+                    <Button.Content>
+                        <TextBlock Text="Выход в море" Background="#FCF4E7"/>
+                    </Button.Content>
+                </Button>
+                <Button Style="{StaticResource Pic_Button}" Command="{Binding Arrange_fight}">
+                    <Button.Background>
+                        <ImageBrush ImageSource="Picrures\побывать в бою.jpg"/>
+                    </Button.Background>
+                    <Button.Content>
+                        <TextBlock Text="Побывать в бою" Background="#FCF4E7"/>
+                    </Button.Content>
+                </Button>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Button Style="{StaticResource Dop_Button}" Command="{Binding Info}">
+                    <Button.Content>
+                        <TextBlock Text="Текущее состояние"/>
+                    </Button.Content>
+                </Button>
+                <Button Style="{StaticResource Dop_Button}" Command="{Binding Remove}">
+                    <Button.Content>
+                        <TextBlock Text="Перезагрузить"/>
+                    </Button.Content>
+                </Button>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
