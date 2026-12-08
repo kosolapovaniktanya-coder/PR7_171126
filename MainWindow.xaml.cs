@@ -28,7 +28,7 @@ namespace PR7_171126
 
         private void Check(object sender, RoutedEventArgs e)
         {
-            Window1 w = new Window1;
+            Window1 w = new Window1();
             w.Show();
         }
     }
